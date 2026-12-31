@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Install Dependencies",
+      "type": "shell",
+      "command": "npm install",
+      "problemMatcher": []
+    },
+    {
+      "label": "2. Start Dev Server (Port 3000)",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Run ML & Security Tests",
+      "type": "shell",
+      "command": "npx tsx --test tests/ml-and-store.test.ts",
+      "problemMatcher": []
+    },
+    {
+      "label": "4. Build Production Bundle",
+      "type": "shell",
+      "command": "npm run build",
+      "problemMatcher": []
+    }
+  ]
+}

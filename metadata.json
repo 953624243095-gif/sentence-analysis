@@ -1,0 +1,6 @@
+{
+  "name": "Sentence Analysis AI",
+  "description": "Every Sentence Has a Story. Discover Its Meaning. A luxury golden AI SaaS platform with 3D effects, User Login, TF-IDF + Logistic Regression NLP, Gemini Deep Analysis, Face Emotion Detection, and Voice-to-Text Studio.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
